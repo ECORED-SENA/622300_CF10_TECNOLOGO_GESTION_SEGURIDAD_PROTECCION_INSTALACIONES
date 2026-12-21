@@ -536,8 +536,8 @@ export default {
     },
     {
       referencia:
-        'ASIS. (2012). Guía para el análisis de riesgos / Protection of Assets. Archivo provisto: ASIS GDL FPSM2009 GUIA SEGURIDAD FISICA.docx.',
-      link: '',
+        'ASIS International. (2009). Facilities physical security measures guideline (ASIS GDL FPSM-2009)',
+      link: 'https://webstore.ansi.org/standards/asis/ASISGDLFPSM2009 ',
     },
     {
       referencia: 'Asis. (2012). Manual de seguridad Fisica Asis.',
@@ -582,13 +582,13 @@ export default {
       link: 'https://blog.citytroops.com/es/10-actividades-clave-guardia-de-seguridad/',
     },
     {
-      referencia: 'Cohen, N. (2009). Manual de Requisitos Operativos de CCTV.',
-      link: 'https://www.dmeresources.com/index.php/component/edocman/57-uk-home-office-cctv-operational-requirements-manual-2009?utm_source=chatgpt.com',
+      referencia: 'Cohen, N. (2009). CCTV operational requirements manual.',
+      link: 'https://comfortzone-cctv.co.uk/wp-content/uploads/2019/04/Home-Office-CCTV-Operations-Manual-HOSDB-2009.pdf?utm_source=chatgpt.com',
     },
     {
       referencia:
-        'Decreto 356 de 1994. (1994). Por el cual se expide el Estatuto de Vigilancia y Seguridad Privada. Diario Oficial de Colombia.',
-      link: 'https://www.supervigilancia.gov.co/publicaciones/211/decreto-356-de-1994---estatuto-de-vigilancia-y-seguridad-privada/',
+        'Decreto Ley 356 de 1994. (1994, 11 de febrero). Por el cual se expide el Estatuto de Vigilancia y Seguridad Privada. Diario Oficial n.º 41.220. ',
+      link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=1341#page=1',
     },
     {
       referencia:
@@ -651,7 +651,7 @@ export default {
     },
     {
       referencia: 'ICBF. (2019). Procedimiento_seguridad_y_vigilancia_privada.',
-      link: 'https://www.icbf.gov.co/sites/default/files/procesos/p50.sa_procedimiento_seguridad_y_vigilancia_privada_v1_0.pdf?utm_source=chatgpt.com',
+      link: 'https://www.icbf.gov.co/sites/default/files/procesos/p50.sa_procedimiento_seguridad_y_vigilancia_privada_v1_0.pdf?',
     },
     {
       referencia: 'ICSI. (s. f.). Liderazgo en seguridad.',
@@ -675,7 +675,7 @@ export default {
     {
       referencia:
         'Landín. (2024). Los centros de control en seguridad privada.',
-      link: 'https://www.auservigroup.com/blog/los-centros-de-control-en-seguridad-privada/#:~:text=CECON,es%20por%20Vigilantes%20de%20Seguridad',
+      link: 'https://auservigroup.com/blog/los-centros-de-control-en-seguridad-privada/#:~:text=CECON,es%20por%20Vigilantes%20de%20Seguridad',
     },
     {
       referencia: 'Lapzo. (2024). Crea un perfil de puestos en minutos.',
@@ -708,11 +708,6 @@ export default {
     },
     {
       referencia:
-        'NovaSeguridad. (s. f.). Importancia del Análisis de esquemas de seguridad.',
-      link: 'https://www.novaseguridad.com.co/analisis-de-esquemas-de-seguridad/',
-    },
-    {
-      referencia:
         'PERF. (2020). Guidance on Policies and Practices for Patrol Canines.',
       link: 'https://www.policeforum.org/assets/Canines.pdf',
     },
@@ -735,10 +730,6 @@ export default {
       link: 'https://www.pwc.com/gx/en/services/forensics/economic-crime-survey.html?utm_source=chatgpt.com',
     },
     {
-      referencia: 'Ranstad. (2015). Cómo impulsar tu crecimiento profesional.',
-      link: 'https://www.randstad.es/contenidos360/desarrollo-profesional/como-impulsar-tu-crecimiento-profesional/',
-    },
-    {
       referencia:
         'RSM. (2018). ¿Cuáles son los objetivos y funciones de la administración de personal?',
       link: 'https://www.rsm.global/peru/es/blog-rsm-peru/objetivos-y-funciones-de-la-administracion-de-personal#:~:text=Son%20parte%20de%20las%20funciones',
@@ -747,10 +738,6 @@ export default {
       referencia:
         'Salgado. (2022). Control de las funciones administrativas aplicadas en una empresa.',
       link: 'https://revistainvestigacionacademicasinfrontera.unison.mx/index.php/RDIASF/article/view/461/540',
-    },
-    {
-      referencia: 'Sánchez. (2015). Cronograma de actividades.',
-      link: 'https://dspace.uaeh.edu.mx/server/api/core/bitstreams/ce72edfa-57d1-454b-8564-2ff3e422f5f8/content',
     },
     {
       referencia: 'Sematex. (s. f.). Registro de eventos.',
@@ -771,8 +758,8 @@ export default {
     },
     {
       referencia:
-        'Supervigilancia. (s. f.). Protocolos operativos del sector vigilancia y seguridad privada.',
-      link: 'https://www.supervigilancia.gov.co/publicaciones/5562/protocolos-operativos-del-sector-vigilancia-y-seguridad-privada/?utm_source=chatgpt.com',
+        'Superintendencia de Vigilancia y Seguridad Privada. (2025, 28 de noviembre). Protocolos operativos del sector vigilancia y seguridad privada.',
+      link: 'https://www.supervigilancia.gov.co/protocolos-operativos-del-sector-vigilancia-y-seguridad-privada',
     },
     {
       referencia:
@@ -796,10 +783,6 @@ export default {
     {
       referencia: 'TNLR. (s. f.). Planificación de seguridad.',
       link: 'https://www.tnlr.org/es/planificacion-de-seguridad/#:~:text=%C2%BFQu%C3%A9%20son%20las%20planificaciones%20de',
-    },
-    {
-      referencia: 'Timecamp. (s. f.). Intervalos de Trabajo.',
-      link: 'https://www.timecamp.com/es/glossary/intervalos-de-trabajo/#:~:text=Los%20Intervalos%20de%20Trabajo%20se',
     },
     {
       referencia:

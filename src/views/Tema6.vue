@@ -25,7 +25,7 @@
                       img(src='@/assets/curso/temas/t6/img2.png', alt='' style="width: 300px").m-auto
                   .col-lg.fit___pasosA-left
                     h3 Definir objetivos y metas
-                    p.mb-0 Se determina qué debe protegerse, frente a que amenazas y que nivel de riesgo puede aceptar la organización.
+                    p.mb-0 Se determina qué debe protegerse, frente a qué amenazas y qué nivel de riesgo puede aceptar la organización.
                 .row.align-items-center
                   .col-lg.mb-4.mb-lg-0
                     h3 Evaluar los riesgos
@@ -240,7 +240,7 @@
           figure(data-aos="zoom-in").mb-5
             .video
               iframe(width="560" height="315" src="https://www.youtube.com/embed/hoRe5uouue0?si=klNpcmhh6REXEDKp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-            figcaption Video. La mejora continua en las organizaciones
+            figcaption Video. La mejora continua en las organizaciones; generalidades
       p.mb-5 La mejora continua puede contextualizarse mediante el siguiente caso:
       .caja-4.color-1.mb-0(data-aos="zoom-in")
         .row.align-items-center

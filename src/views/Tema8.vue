@@ -14,7 +14,7 @@
       figure(data-aos="zoom-in").mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/bERop99ZjCo?si=jHF0Ivg0OGKo84oI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Protocolos de seguridad
+        figcaption Video. Definición de protocolo
       p.mb-5 Los protocolos se distinguen por las siguientes características:
       .bg-carrusel
         .px-5

@@ -55,7 +55,7 @@
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
                   h4 Planeación
-                  p.mb-0 Anticipa las acciones necesarias y define metas, estrategias, recursos y cronogramas. En seguridad privada comprende la proyección del personal, la asignación de turnos, la gestión presupuestal y la evaluación de riesgos.
+                  p.mb-0 Anticipa las acciones necesarias y define metas, estrategias, recursos y cronogramas. En el ámbito de la seguridad privada, la planeación comprende la proyección del personal, la asignación de turnos, la gestión presupuestal y la evaluación de riesgos.
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t10/img6.png', alt='' style="max-width: 500px").m-auto

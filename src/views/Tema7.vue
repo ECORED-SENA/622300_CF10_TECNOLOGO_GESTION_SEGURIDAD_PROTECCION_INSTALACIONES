@@ -11,7 +11,7 @@
       figure(data-aos="zoom-in").mb-0
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/bqhxWxbbxrE?si=StRKIEMCC2wTJVGo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Generalidades de la gestión del talento humano
+        figcaption Video. Generalidades de la gestión del talento humano - Introducción
       Separador
       #t_7_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 7.1 Gestión de Recursos Humanos en la seguridad privada
@@ -88,7 +88,7 @@
             h4 Anexo 1. Selección, formación y evaluación del personal de seguridad privada
             p.mb-0 Este anexo desarrolla los criterios y las herramientas aplicables a la selección, formación y evaluación del personal en seguridad privada. 
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Seleccion_Personal_Seguridad.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Seleccion_Formacion_Evaluacion_Personal_Seguridad_Privada.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador
