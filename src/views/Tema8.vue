@@ -162,19 +162,19 @@
                       th.texto-left Procedimiento de seguridad
                   tbody
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Enfoque
+                      td.ajuste-border-tabla.texto-left Enfoque
                       td.ajuste-border-tabla.texto-left Define qué debe realizarse y por qué.
                       td.texto-left Determina cómo debe realizarse y quién interviene.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Naturaleza
+                      td.ajuste-border-tabla.texto-left Naturaleza
                       td.ajuste-border-tabla.texto-left General y orientadora.
                       td.texto-left Específica y detallada.
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Función
+                      td.ajuste-border-tabla.texto-left Función
                       td.ajuste-border-tabla.texto-left Establece directrices y normas.
                       td.texto-left Organiza pasos y tareas.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Ejemplo
+                      td.ajuste-border-tabla.texto-left Ejemplo
                       td.ajuste-border-tabla.texto-left Protocolo de evacuación por incendio.
                       td.texto-left Procedimiento para abrir una puerta de evacuación.
           p.mb-0 Ambos documentos son complementarios: el protocolo orienta la actuación general y el procedimiento concreta su ejecución en actividades, responsables y secuencias definidas.

@@ -240,7 +240,7 @@
           figure(data-aos="zoom-in").mb-5
             .video
               iframe(width="560" height="315" src="https://www.youtube.com/embed/hoRe5uouue0?si=klNpcmhh6REXEDKp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-            figcaption Video. La mejora continua en las organizaciones; generalidades
+            figcaption Video. La mejora continua en las organizaciones
       p.mb-5 La mejora continua puede contextualizarse mediante el siguiente caso:
       .caja-4.color-1.mb-0(data-aos="zoom-in")
         .row.align-items-center

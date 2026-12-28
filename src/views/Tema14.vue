@@ -148,13 +148,13 @@
                       th.texto-left Descripción de novedad
                   tbody
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Libro de novedades
+                      td.ajuste-border-tabla.texto-left Libro de novedades
                       td.texto-left Registra manualmente los acontecimientos de cada turno de forma cronológica y sin enmendaduras.
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Reporte digital
+                      td.ajuste-border-tabla.texto-left Reporte digital
                       td.texto-left Utiliza aplicaciones o programas para registrar y comunicar las novedades en tiempo real.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Informe escrito
+                      td.ajuste-border-tabla.texto-left Informe escrito
                       td.texto-left Documenta formalmente los incidentes que requieren una descripción detallada, análisis y conclusiones.
           p.mb-5 El siguiente pódcast profundiza en la elaboración de reportes mediante el análisis de un caso aplicado. Se invita al aprendiz a reproducirlo y analizar las decisiones adoptadas, con el propósito de identificar los criterios que permiten comunicar los hechos con claridad, objetividad, oportunidad y trazabilidad.
           .row.align-items-center.m-0.mb-5

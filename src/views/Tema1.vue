@@ -65,27 +65,27 @@
                       th.texto-left Seguridad privada
                   tbody
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Finalidad
+                      td.ajuste-border-tabla.texto-left Finalidad
                       td.ajuste-border-tabla.texto-left Protege el orden, la convivencia y la seguridad de la ciudadanía en general.
                       td.texto-left Protege personas, bienes, procesos o instalaciones determinados por el contratante.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Responsabilidad
+                      td.ajuste-border-tabla.texto-left Responsabilidad
                       td.ajuste-border-tabla.texto-left Corresponde al Estado y se desarrolla mediante las autoridades legalmente facultadas.
                       td.texto-left Corresponde a empresas y servicios autorizados, sometidos a regulación y supervisión estatal.
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Forma de presentación
+                      td.ajuste-border-tabla.texto-left Forma de presentación
                       td.ajuste-border-tabla.texto-left Se presta como una función estatal y no requiere contratos individuales con la ciudadanía.
                       td.texto-left Se presta mediante una relación contractual que establece su alcance, condiciones y responsabilidades.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Ámbito de actuación
+                      td.ajuste-border-tabla.texto-left Ámbito de actuación
                       td.ajuste-border-tabla.texto-left Interviene en asuntos que afectan el interés general, conforme a las competencias legales.
                       td.texto-left Actúa en espacios, actividades o servicios específicos definidos mediante el contrato.
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Facultades
+                      td.ajuste-border-tabla.texto-left Facultades
                       td.ajuste-border-tabla.texto-left Ejerce las atribuciones de autoridad y coerción conferidas por la ley.
                       td.texto-left Aplica medidas preventivas y de vigilancia sin sustituir las funciones exclusivas de las autoridades públicas.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Beneficiarios
+                      td.ajuste-border-tabla.texto-left Beneficiarios
                       td.ajuste-border-tabla.texto-left Está dirigida a la población y a la protección del interés colectivo.
                       td.texto-left Está dirigida al cliente, a la organización o a las personas cubiertas por el servicio contratado.
           p.mb-0 Las diferencias delimitan la actuación de cada modalidad y permiten establecer mecanismos de coordinación respetuosos de las competencias y responsabilidades legalmente asignadas.

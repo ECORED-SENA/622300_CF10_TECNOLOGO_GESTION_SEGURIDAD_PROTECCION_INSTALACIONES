@@ -91,16 +91,16 @@
                       th.texto-left Descripción
                   tbody
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Control de acceso
+                      td.ajuste-border-tabla.texto-left Control de acceso
                       td.texto-left Regula el ingreso y la salida de personas o vehículos mediante puertas, torniquetes, esclusas, sistemas biométricos o tarjetas de acceso.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Control de calidad
+                      td.ajuste-border-tabla.texto-left Control de calidad
                       td.texto-left Evalúa el cumplimiento de los estándares relacionados con la capacitación, los procedimientos y el uso de la tecnología.
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Control de riesgos
+                      td.ajuste-border-tabla.texto-left Control de riesgos
                       td.texto-left Identifica, evalúa y minimiza los riesgos mediante acciones de planificación, aplicación y mejora continua.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Control operativo
+                      td.ajuste-border-tabla.texto-left Control operativo
                       td.texto-left Supervisa al personal y comprueba el cumplimiento de horarios, la presentación y la aplicación de los protocolos (Función Pública, 2022; IBM, s. f.; EPIA, 2025).
           p.mb-5 La definición del objetivo permite seleccionar el control más adecuado según las necesidades del servicio.
           .titulo-tercer-nivel.mb-5(data-aos="fade-right")

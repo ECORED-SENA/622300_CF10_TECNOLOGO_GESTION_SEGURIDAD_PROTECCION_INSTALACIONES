@@ -790,10 +790,6 @@ export default {
       link: 'https://www.trackvigilante.com/blog/indicadores-de-desempeno-en-seguridad-clave-para-la-eficiencia-operativa/#:~:text=Los%20indicadores%20de%20desempe%C3%B1o%20en%20seguridad%20son%20m%C3%A9tricas%20cuantificables',
     },
     {
-      referencia: 'Twnel. (s. f.). Digitalización de Minutas de Seguridad.',
-      link: 'https://www.twnel.com/empresas-de-vigilancia-y-seguridad-privada-es-hora-de-cambiar-o-morir/?utm_source=chatgpt.com',
-    },
-    {
       referencia:
         'Unidad para las víctimas. (2021). Procedimientos servicios generales.',
       link: 'https://www.unidadvictimas.gov.co/wp-content/uploads/2019/09/instructivovigilanciav3.pdf?utm_source=chatgpt.com',

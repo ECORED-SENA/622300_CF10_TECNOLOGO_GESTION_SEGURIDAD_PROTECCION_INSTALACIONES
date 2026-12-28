@@ -87,19 +87,19 @@
                       th.texto-left Perfil de puesto
                   tbody
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Formación académica: títulos, certificaciones y procesos formativos relacionados con el área de desempeño.
+                      td.ajuste-border-tabla.texto-left Formación académica: títulos, certificaciones y procesos formativos relacionados con el área de desempeño.
                       td.texto-left Descripción del cargo: propósito y contribuciones del puesto dentro de la organización.
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Experiencia laboral: trayectoria profesional y funciones desarrolladas en trabajos anteriores.
+                      td.ajuste-border-tabla.texto-left Experiencia laboral: trayectoria profesional y funciones desarrolladas en trabajos anteriores.
                       td.texto-left Competencias requeridas: conocimientos, habilidades y aptitudes necesarias para desempeñar el cargo.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Habilidades y competencias: capacidades técnicas y personales que posee el individuo.
+                      td.ajuste-border-tabla.texto-left Habilidades y competencias: capacidades técnicas y personales que posee el individuo.
                       td.texto-left Niveles de competencia: grado de dominio requerido para cada competencia.
                     tr
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Aspiraciones profesionales: metas y objetivos relacionados con el crecimiento laboral.
+                      td.ajuste-border-tabla.texto-left Aspiraciones profesionales: metas y objetivos relacionados con el crecimiento laboral.
                       td.texto-left Descripción de tareas: responsabilidades y actividades correspondientes al puesto.
                     tr.ajuste-color-tabla
-                      td.ajuste-border-tabla.texto-left.text-weight-bold Logros y resultados: resultados alcanzados y aportes generados durante la trayectoria profesional.
+                      td.ajuste-border-tabla.texto-left Logros y resultados: resultados alcanzados y aportes generados durante la trayectoria profesional.
                       td.texto-left —
           p.mb-0 La comparación permite establecer la correspondencia entre las capacidades de una persona y los requerimientos definidos para el cargo.
 

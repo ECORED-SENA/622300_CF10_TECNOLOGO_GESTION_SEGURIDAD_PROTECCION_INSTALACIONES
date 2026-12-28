@@ -76,42 +76,42 @@
                   th.texto-left Técnicas de manejo
               tbody
                 tr
-                  td.ajuste-border-tabla.texto-left.text-weight-bold Lector de tarjetas / credenciales
+                  td.ajuste-border-tabla.texto-left Lector de tarjetas / credenciales
                   td.ajuste-border-tabla.texto-left RFID, tarjeta de proximidad y móvil NFC.
                   td.ajuste-border-tabla.texto-left Control de acceso electrónico, trazabilidad de entradas/salidas arXiv.
                   td.ajuste-border-tabla.texto-left Manual de configuración (usuarios, niveles), mantenimiento y base de datos.
                   td.ajuste-border-tabla.texto-left Instalación lector, panel de control, red y #[i software].
                   td.texto-left Registro de credenciales, revocación y auditoría de accesos.
                 tr.ajuste-color-tabla
-                  td.ajuste-border-tabla.texto-left.text-weight-bold Lectores biométricos
+                  td.ajuste-border-tabla.texto-left Lectores biométricos
                   td.ajuste-border-tabla.texto-left Huella dactilar, facial e iris.
                   td.ajuste-border-tabla.texto-left Alta seguridad y verifica identidad única.
                   td.ajuste-border-tabla.texto-left Manual de configuración, calibración y mantenimiento limpieza.
                   td.ajuste-border-tabla.texto-left Conexión lector, controlador y  red/SaaS.
                   td.texto-left Limpieza de sensor, control de falsas aceptaciones y auditoría.
                 tr
-                  td.ajuste-border-tabla.texto-left.text-weight-bold Cámara(s) de videovigilancia / CCTV
+                  td.ajuste-border-tabla.texto-left Cámara(s) de videovigilancia / CCTV
                   td.ajuste-border-tabla.texto-left Analógica, IP, PTZ y <i>fisheye</i>.
                   td.ajuste-border-tabla.texto-left Monitoreo visual y registro para evidencia.
                   td.ajuste-border-tabla.texto-left Manual de instalación (ángulos, iluminación), mantenimiento y almacenamiento.
                   td.ajuste-border-tabla.texto-left Alimentación PoE/Ethernet, red y servidor vídeo.
                   td.texto-left Verificación calidad imagen, giro/manual PTZ y exportación grabaciones.
                 tr.ajuste-color-tabla
-                  td.ajuste-border-tabla.texto-left.text-weight-bold Botón de pánico / alarma personal
+                  td.ajuste-border-tabla.texto-left Botón de pánico / alarma personal
                   td.ajuste-border-tabla.texto-left Botón fijo en muro, pulsera y app móvil.
                   td.ajuste-border-tabla.texto-left Permitir alarma inmediata desde persona o sitio.
                   td.ajuste-border-tabla.texto-left Manual de instalación, #[i testing] y protocolo de respuesta.
                   td.ajuste-border-tabla.texto-left Alimentación/ batería, red/ inalámbrico y central de alarma.
                   td.texto-left Simulacros de activación, verificación de tiempos de respuesta y registro de activaciones.
                 tr
-                  td.ajuste-border-tabla.texto-left.text-weight-bold Sistema de gestión de acceso / PSIM
+                  td.ajuste-border-tabla.texto-left Sistema de gestión de acceso / PSIM
                   td.ajuste-border-tabla.texto-left Plataforma software, integración de CCTV, control de acceso y alarmas.
                   td.ajuste-border-tabla.texto-left Consolida eventos, supervisión, análisis y respuesta.
                   td.ajuste-border-tabla.texto-left Manual de usuario, manual técnico, mantenimiento y #[i backup].
                   td.ajuste-border-tabla.texto-left Conexión de múltiples subsistemas (CCTV, lectores, sensores) sobre red y servidor.
                   td.texto-left Entrenamiento de supervisores, generación de informes y auditoría de eventos.
                 tr.ajuste-color-tabla
-                  td.ajuste-border-tabla.texto-left.text-weight-bold Máquina de rayos X para equipaje / paquetes
+                  td.ajuste-border-tabla.texto-left Máquina de rayos X para equipaje / paquetes
                   td.ajuste-border-tabla.texto-left Escáner de equipaje y túnel de rayos X.
                   td.ajuste-border-tabla.texto-left Inspección visual/tecnológica de contenido y control de entrada.
                   td.ajuste-border-tabla.texto-left Manual de operación, calibración de rayos, mantenimiento y seguridad radiológica.
