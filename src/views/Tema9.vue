@@ -212,7 +212,7 @@
             h4 Anexo 2. Fases para elaborar un estudio de seguridad
             p.mb-0 Se invita al aprendiz a consultar la lectura complementaria “#[b Anexo 2. Fases para elaborar un estudio de seguridad”], en la cual se desarrollan las actividades correspondientes al prediagnóstico, la planificación, el trabajo de campo, la elaboración del informe y el seguimiento.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_02_Fases_Elaborar_Estudio_Seguridad.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_02_Fases_Elaborar_Estudio_Seguridad.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
 

@@ -88,7 +88,7 @@
             h4 Anexo 1. Selección, formación y evaluación del personal de seguridad privada
             p.mb-0 Este anexo desarrolla los criterios y las herramientas aplicables a la selección, formación y evaluación del personal en seguridad privada. 
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Seleccion_Formacion_Evaluacion_Personal_Seguridad_Privada.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_01_Seleccion_Formacion_Evaluacion_Personal_Seguridad_Privada.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador
